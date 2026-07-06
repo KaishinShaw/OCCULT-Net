@@ -46,7 +46,7 @@ The signal embedding and the three image embeddings are concatenated into a 5120
 *AUROC = area under the ROC curve · AUPRC = area under the precision–recall curve · PPV/NPV = positive/negative predictive value.*
 
 Optimal operating thresholds (max Youden index): **0.385** internal · **0.340** external.
-
+† P < 0.001 vs. OCCULT-Net. "–" = not reported at that granularity in the source study.
 ---
 
 *OCCULT-Net targets the sensitivity gap left by ST-segment-based STEMI screening, aiming to give emergency clinicians a non-invasive, interpretable signal for triage and reperfusion decisions in acute coronary syndrome.*
